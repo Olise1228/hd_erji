@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="hearingaidreminder.pojo.mapper.ReminderSettingMapper">
+
+    <resultMap id="BaseResultMap" type="hearingaidreminder.pojo.domain.ReminderSetting">
+            <id property="settingId" column="setting_id" jdbcType="INTEGER"/>
+            <result property="deviceId" column="device_id" jdbcType="INTEGER"/>
+            <result property="cycleDays" column="cycle_days" jdbcType="TINYINT"/>
+            <result property="dailyTime" column="daily_time" jdbcType="TIMESTAMP"/>
+            <result property="delayMinutes" column="delay_minutes" jdbcType="SMALLINT"/>
+            <result property="createTime" column="create_time" jdbcType="TIMESTAMP"/>
+            <result property="updateTime" column="update_time" jdbcType="TIMESTAMP"/>
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        setting_id,device_id,cycle_days,daily_time,delay_minutes,create_time,
+        update_time
+    </sql>
+</mapper>
